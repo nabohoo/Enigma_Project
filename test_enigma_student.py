@@ -1,5 +1,5 @@
 import unittest
-from Enigma import Plugboard, Rotor, Reflector, EnigmaMachine, make_machine, ROTOR_SPECS, REFLECTOR_B
+from enigma import Plugboard, Rotor, Reflector, EnigmaMachine, make_machine, ROTOR_SPECS, REFLECTOR_B
 
 
 class TestStudentEnigma(unittest.TestCase):
